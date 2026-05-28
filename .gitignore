@@ -1,0 +1,8 @@
+.env
+__py__cache__/
+db.sqlite3
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.pot

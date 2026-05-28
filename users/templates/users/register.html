@@ -1,0 +1,17 @@
+{%extends 'users/base.html'%}
+
+{%block title%} Register {%endblock%}
+
+{%block content%}
+<div>
+    <p>register now you dumbo!!!! nowww!!</p>
+
+    <form action="{%url 'users:register' %}" method="POST">
+        {%csrf_token%}
+        {{form.as_p}}
+
+        <input type="submit">
+        
+    </form>
+</div>
+{%endblock%}

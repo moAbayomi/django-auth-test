@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email testing. test yourself</title>
+</head>
+<body>
+
+    <p>this nigga suckkkkk. anyway this is the dashboard. okay?</p>
+
+    <p>this stuff, btw. usually these things, you go really need sign up. okay?</p>
+
+    {%if user.is_authenticated%}
+    <p>hi {{user.username}}</p>
+    <form action="{%url 'logout' %}" method="POST">
+        {%csrf_token%}
+        <input type="submit" value="logout">
+    </form>
+    {%else%}
+    <a href="{%url 'users:register' %}">Register now!!!!</a>
+    <a href="{%url 'login'%}">login</a>
+    {%endif%}
+</body>
+</html>
